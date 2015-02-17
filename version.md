@@ -1,3 +1,2 @@
-1.use mongodb to save data
-2.use emberjs to replace vue.js
-3.support cookies
+## 1.support cookies
+## 2.use restful to combine ember and express
